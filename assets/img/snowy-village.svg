@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Snowy village at dusk">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a6e"/><stop offset="0.55" stop-color="#6f93c9"/><stop offset="1" stop-color="#f3c9a0"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe0f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.9">
+    <circle cx="70" cy="60" r="3"/><circle cx="180" cy="110" r="2"/><circle cx="300" cy="50" r="3"/><circle cx="420" cy="95" r="2"/>
+    <circle cx="530" cy="55" r="3"/><circle cx="240" cy="170" r="2"/><circle cx="470" cy="170" r="2"/><circle cx="110" cy="190" r="2"/>
+  </g>
+  <circle cx="470" cy="120" r="42" fill="#fff6d6"/><circle cx="484" cy="110" r="38" fill="#1e3a6e" opacity="0.0"/>
+  <path d="M0 360 Q150 290 300 345 T600 330 L600 600 L0 600Z" fill="#dfeaf7"/>
+  <!-- church -->
+  <rect x="255" y="250" width="90" height="100" fill="#8b3a3a"/>
+  <polygon points="245,252 300,190 355,252" fill="#5b2323"/>
+  <rect x="293" y="150" width="14" height="48" fill="#8b3a3a"/><polygon points="288,152 300,126 312,152" fill="#5b2323"/>
+  <rect x="285" y="290" width="30" height="60" rx="15" fill="#ffd36b"/>
+  <!-- houses -->
+  <rect x="60" y="330" width="110" height="80" fill="#b5523b"/><polygon points="50,332 115,275 180,332" fill="#fdfdfd"/>
+  <rect x="85" y="355" width="22" height="26" fill="#ffd36b"/><rect x="125" y="355" width="22" height="26" fill="#ffd36b"/>
+  <rect x="430" y="320" width="120" height="90" fill="#3f6e57"/><polygon points="420,322 490,262 560,322" fill="#fdfdfd"/>
+  <rect x="455" y="350" width="22" height="26" fill="#ffd36b"/><rect x="500" y="350" width="22" height="26" fill="#ffd36b"/>
+  <!-- pines -->
+  <g fill="#1f5a45">
+    <polygon points="200,420 225,350 250,420"/><polygon points="205,380 225,320 245,380"/>
+    <polygon points="370,430 395,360 420,430"/><polygon points="375,390 395,330 415,390"/>
+  </g>
+  <path d="M0 440 Q150 400 300 440 T600 430 L600 600 L0 600Z" fill="url(#hill)"/>
+  <path d="M0 520 Q200 480 380 520 T600 510 L600 600 L0 600Z" fill="#ffffff"/>
+  <!-- snowman -->
+  <circle cx="300" cy="545" r="34" fill="#fff" stroke="#cdd9e8" stroke-width="2"/>
+  <circle cx="300" cy="497" r="24" fill="#fff" stroke="#cdd9e8" stroke-width="2"/>
+  <circle cx="300" cy="460" r="17" fill="#fff" stroke="#cdd9e8" stroke-width="2"/>
+  <rect x="286" y="432" width="28" height="12" fill="#222"/><rect x="278" y="443" width="44" height="5" fill="#222"/>
+  <circle cx="294" cy="458" r="2" fill="#222"/><circle cx="306" cy="458" r="2" fill="#222"/>
+  <polygon points="300,462 316,466 300,469" fill="#ff8a3d"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Santa's toy workshop interior">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a3b24"/><stop offset="1" stop-color="#4a2113"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffcf66" stop-opacity="0.9"/><stop offset="1" stop-color="#ffcf66" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#wall)"/>
+  <!-- wood planks -->
+  <g stroke="#3a190d" stroke-width="3" opacity="0.5">
+    <line x1="0" y1="80" x2="600" y2="80"/><line x1="0" y1="160" x2="600" y2="160"/><line x1="0" y1="240" x2="600" y2="240"/>
+    <line x1="0" y1="320" x2="600" y2="320"/><line x1="0" y1="400" x2="600" y2="400"/>
+  </g>
+  <!-- window with candy-stripe frame -->
+  <rect x="40" y="60" width="150" height="150" fill="#16264d" stroke="#d33a3a" stroke-width="12"/>
+  <g fill="#fff"><circle cx="80" cy="100" r="3"/><circle cx="130" cy="140" r="3"/><circle cx="160" cy="90" r="2"/><circle cx="100" cy="180" r="2"/></g>
+  <line x1="115" y1="60" x2="115" y2="210" stroke="#fff" stroke-width="6"/><line x1="40" y1="135" x2="190" y2="135" stroke="#fff" stroke-width="6"/>
+  <!-- shelves with toys -->
+  <rect x="260" y="120" width="300" height="14" fill="#c98a4b"/>
+  <rect x="260" y="230" width="300" height="14" fill="#c98a4b"/>
+  <rect x="280" y="72" width="44" height="48" fill="#d33a3a"/><rect x="280" y="72" width="44" height="10" fill="#f2d16b"/>
+  <circle cx="370" cy="98" r="22" fill="#3a8f5d"/><rect x="362" y="72" width="16" height="10" fill="#f2d16b"/>
+  <polygon points="430,120 470,120 450,72" fill="#3b6fd1"/><rect x="500" y="84" width="44" height="36" fill="#f2d16b"/><rect x="510" y="94" width="24" height="16" fill="#d33a3a"/>
+  <rect x="285" y="182" width="52" height="48" fill="#8c52c9"/><circle cx="300" cy="206" r="6" fill="#fff"/><circle cx="322" cy="206" r="6" fill="#fff"/>
+  <rect x="380" y="172" width="60" height="58" fill="#d33a3a" rx="6"/><rect x="380" y="196" width="60" height="10" fill="#fff"/>
+  <circle cx="500" cy="204" r="26" fill="#f08a3b"/><circle cx="500" cy="204" r="10" fill="#7a3b24"/>
+  <!-- lantern glow -->
+  <circle cx="300" cy="20" r="150" fill="url(#glow)"/>
+  <line x1="300" y1="0" x2="300" y2="30" stroke="#222" stroke-width="3"/>
+  <rect x="284" y="30" width="32" height="36" rx="6" fill="#ffd36b" stroke="#222" stroke-width="3"/>
+  <!-- workbench -->
+  <rect x="0" y="420" width="600" height="30" fill="#d9a066"/><rect x="0" y="450" width="600" height="150" fill="#6a3418"/>
+  <rect x="40" y="450" width="26" height="150" fill="#4a2113"/><rect x="534" y="450" width="26" height="150" fill="#4a2113"/>
+  <!-- gift boxes -->
+  <rect x="90" y="350" width="90" height="70" fill="#d33a3a"/><rect x="127" y="350" width="16" height="70" fill="#f2d16b"/><rect x="90" y="378" width="90" height="14" fill="#f2d16b"/>
+  <rect x="210" y="372" width="70" height="48" fill="#3a8f5d"/><rect x="237" y="372" width="14" height="48" fill="#fff"/>
+  <!-- toy train -->
+  <rect x="340" y="380" width="80" height="40" fill="#3b6fd1"/><rect x="390" y="350" width="30" height="30" fill="#3b6fd1"/>
+  <rect x="352" y="360" width="14" height="20" fill="#222"/>
+  <g fill="#222"><circle cx="360" cy="422" r="12"/><circle cx="400" cy="422" r="12"/></g>
+  <rect x="440" y="392" width="70" height="28" fill="#f2d16b"/><g fill="#222"><circle cx="458" cy="422" r="10"/><circle cx="494" cy="422" r="10"/></g>
+  <!-- hammer and gear -->
+  <rect x="120" y="500" width="150" height="14" fill="#c98a4b"/><rect x="250" y="486" width="46" height="40" fill="#8a8f98"/>
+  <circle cx="440" cy="520" r="36" fill="#f2d16b" stroke="#a37b1c" stroke-width="6"/><circle cx="440" cy="520" r="12" fill="#6a3418"/>
+</svg>

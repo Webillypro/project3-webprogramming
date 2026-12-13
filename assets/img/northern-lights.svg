@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Northern lights over frozen lake and pines">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050b24"/><stop offset="1" stop-color="#14305a"/></linearGradient>
+    <linearGradient id="aur1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3dffb0" stop-opacity="0"/><stop offset="0.5" stop-color="#3dffb0" stop-opacity="0.75"/><stop offset="1" stop-color="#3dffb0" stop-opacity="0"/></linearGradient>
+    <linearGradient id="aur2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b06bff" stop-opacity="0"/><stop offset="0.5" stop-color="#b06bff" stop-opacity="0.6"/><stop offset="1" stop-color="#b06bff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b5c8f"/><stop offset="1" stop-color="#0d2547"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#night)"/>
+  <g fill="#fff">
+    <circle cx="40" cy="40" r="2"/><circle cx="120" cy="90" r="1.5"/><circle cx="210" cy="30" r="2"/><circle cx="330" cy="70" r="1.5"/>
+    <circle cx="410" cy="25" r="2"/><circle cx="520" cy="80" r="2"/><circle cx="570" cy="30" r="1.5"/><circle cx="60" cy="170" r="1.5"/>
+    <circle cx="260" cy="130" r="1.5"/><circle cx="470" cy="150" r="1.5"/>
+  </g>
+  <path d="M-20 260 C80 60 160 330 260 140 S430 300 520 80 S600 220 640 150 L640 330 C560 360 480 220 400 360 S220 220 120 380 S0 300 -20 340Z" fill="url(#aur1)"/>
+  <path d="M-20 200 C100 20 190 260 300 90 S450 240 640 60 L640 210 C520 300 420 150 320 250 S140 120 -20 280Z" fill="url(#aur2)"/>
+  <!-- distant mountains -->
+  <polygon points="0,400 90,310 170,380 260,290 360,390 450,320 540,385 600,340 600,600 0,600" fill="#0b1a36"/>
+  <!-- frozen lake -->
+  <rect x="0" y="420" width="600" height="180" fill="url(#ice)"/>
+  <path d="M0 440 C100 470 200 430 300 462 S500 440 600 470" stroke="#8fd3ff" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M0 520 C120 545 240 500 360 530 S520 520 600 540" stroke="#8fd3ff" stroke-width="2" fill="none" opacity="0.4"/>
+  <ellipse cx="300" cy="500" rx="150" ry="22" fill="#3dffb0" opacity="0.18"/>
+  <!-- pines -->
+  <g fill="#04101f">
+    <polygon points="40,430 80,300 120,430"/><polygon points="52,380 80,270 108,380"/><polygon points="62,340 80,240 98,340"/>
+    <polygon points="470,430 515,290 560,430"/><polygon points="482,375 515,255 548,375"/><polygon points="494,330 515,225 536,330"/>
+    <polygon points="150,430 175,350 200,430"/><polygon points="400,430 425,355 450,430"/>
+  </g>
+  <!-- reindeer silhouette -->
+  <g fill="#04101f">
+    <ellipse cx="300" cy="412" rx="34" ry="16"/><rect x="274" y="414" width="6" height="28"/><rect x="292" y="414" width="6" height="28"/><rect x="310" y="414" width="6" height="28"/><rect x="326" y="414" width="6" height="28"/>
+    <polygon points="326,402 346,372 356,380 340,412"/><circle cx="352" cy="372" r="9"/>
+  </g>
+  <g stroke="#04101f" stroke-width="3" fill="none"><path d="M348 364 L342 346 M345 354 L334 350 M352 363 L358 344 M355 352 L366 348"/></g>
+</svg>
